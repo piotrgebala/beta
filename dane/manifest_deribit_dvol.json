@@ -2,53 +2,53 @@
  "zrodlo": "https://www.deribit.com/api/v2/public/get_volatility_index_data",
  "rozdzielczosc": "1D",
  "skrypt": "dane/deribit_dvol.py",
- "wersja_skryptu": "86d9654429831877795570c46130d78b94ef45c1",
- "utworzono": "2026-12-21T06:10:02+00:00",
+ "wersja_skryptu": "763f083749408ae406bf49ab1bbb1acba0468072",
+ "utworzono": "2026-12-22T06:10:02+00:00",
  "od": "2021-01-01",
- "do_wylacznie": "2026-12-21",
+ "do_wylacznie": "2026-12-22",
  "strony": [
   {
    "waluta": "BTC",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1797811199999&resolution=1D",
-   "sha256": "b3c95c9e3d02124e2351e09053cd713d75fb1ed42add56875166391327633000",
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1797897599999&resolution=1D",
+   "sha256": "5cd49b8c81cc0900fb1163b6e2f62c8f9b565de30b11b7bb2dc71535c463252d",
    "wiersze": 1000
   },
   {
    "waluta": "BTC",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1711324800000&resolution=1D",
-   "sha256": "f55691911b2103909d0f573f71661dda0c7b51a1a919e2cb3f2947c46519daad",
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1711411200000&resolution=1D",
+   "sha256": "c343e65c6eb3810ae27ca2ef6fb7f9e23fa6cd4cc0d75a0c5890c1748e12171c",
    "wiersze": 1000
   },
   {
    "waluta": "BTC",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1624924800000&resolution=1D",
-   "sha256": "8fa8884f5748b8a7f76b9ac221d2bcde180cc24bb6f5d48a2dd221e28a299ffb",
-   "wiersze": 98
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1609459200000&end_timestamp=1625011200000&resolution=1D",
+   "sha256": "930d3234f842b43b32e43eb6c8be14f225397c983622e221af961dc470a16e6e",
+   "wiersze": 99
   },
   {
    "waluta": "ETH",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1797811199999&resolution=1D",
-   "sha256": "84be68647cc4c5d60ed3205ec98cff835fbd5f5a1ae6fa8f3c7d847e8f13c556",
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1797897599999&resolution=1D",
+   "sha256": "f08db363183f0008900765efcb9f5ac60aacbae0f59e459ba7889026dbdc3f9a",
    "wiersze": 1000
   },
   {
    "waluta": "ETH",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1711324800000&resolution=1D",
-   "sha256": "3171891515ad1bed4d9c297c1898cbbb279f1c1aa096def15fcb5135262b74a1",
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1711411200000&resolution=1D",
+   "sha256": "dea033cba890751347f8ce6e306aa4c4d7bd47bfa6e8593de6bdf8c1f902edb3",
    "wiersze": 1000
   },
   {
    "waluta": "ETH",
-   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1624924800000&resolution=1D",
-   "sha256": "438fa7d263e05e4bf547ecf20753e2cd17836f64650c23cc2ff7340baed7305d",
-   "wiersze": 98
+   "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1609459200000&end_timestamp=1625011200000&resolution=1D",
+   "sha256": "54e02daa1c486d392c360d41e935bb6af16a7e09a5200fb293c2f9567317e82e",
+   "wiersze": 99
   }
  ],
  "jakosc": {
   "BTC": {
-   "wiersze": 2098,
+   "wiersze": 2099,
    "od": "2021-03-24 00:00:00+00:00",
-   "do": "2026-12-20 00:00:00+00:00",
+   "do": "2026-12-21 00:00:00+00:00",
    "duplikaty": 0,
    "dziury": 0,
    "brakujace_dni": 0,
@@ -56,12 +56,12 @@
    "poza_zakresem": 0,
    "niespojne_ohlc": 0,
    "parquet": "BTC_1d.parquet",
-   "parquet_sha256": "9539d067d63704c69d2df071bf3d7d1f92692903aab777b21b10f2b3bb6ea7d8"
+   "parquet_sha256": "f29fd3e362e9ed94f58b2b496d7777fcafc7732895db04fc53f1d1710b3e7f0b"
   },
   "ETH": {
-   "wiersze": 2098,
+   "wiersze": 2099,
    "od": "2021-03-24 00:00:00+00:00",
-   "do": "2026-12-20 00:00:00+00:00",
+   "do": "2026-12-21 00:00:00+00:00",
    "duplikaty": 0,
    "dziury": 0,
    "brakujace_dni": 0,
@@ -69,7 +69,7 @@
    "poza_zakresem": 0,
    "niespojne_ohlc": 0,
    "parquet": "ETH_1d.parquet",
-   "parquet_sha256": "73a307a05621895462dacb51e37b4c7ee05e9a6e351e1a0575593d1366763939"
+   "parquet_sha256": "e4dead9eb91ed3d682b3698de398b23ce8944c6d1f6152957ba65652ca4e1862"
   }
  },
  "kontrola_pozytywna_btc_2021_05_19": {
